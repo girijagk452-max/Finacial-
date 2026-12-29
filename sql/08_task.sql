@@ -1,0 +1,7 @@
+-- Optional: replace DEMO_WH with an authorized existing warehouse before execution.
+-- CREATE OR REPLACE TASK FUNDRAISING_DW.GOLD.TASK_RECONCILE_GIFTS
+--   WAREHOUSE = DEMO_WH
+--   SCHEDULE = 'USING CRON 0 2 * * * UTC'
+-- AS CALL FUNDRAISING_DW.GOLD.SP_RECONCILE_GIFTS();
+-- Task remains suspended until explicitly resumed after review.
+-- -- This is set up

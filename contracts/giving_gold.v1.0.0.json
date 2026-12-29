@@ -1,0 +1,17 @@
+{
+  "name": "giving_gold",
+  "version": "1.0.0",
+  "owner": "Finance Data Owner (TBD)",
+  "sla": {
+    "freshness": "TBD by Finance"
+  },
+  "columns": {
+    "GIFT_ID": "VARCHAR",
+    "DONOR_ID": "VARCHAR",
+    "PAYMENT_ID": "VARCHAR",
+    "GIFT_AMOUNT": "NUMBER(18,2)",
+    "RECON_STATUS": "VARCHAR",
+    "LAST_UPDATED": "TIMESTAMP_NTZ"
+  },
+  "breaking_change_policy": "Major version plus consumer migration plan"
+}
